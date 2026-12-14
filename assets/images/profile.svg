@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 760" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract student developer portrait</title>
+  <desc id="desc">A stylized silhouette on a dark background with electric blue and violet light.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#11131b"/><stop offset="1" stop-color="#202140"/></linearGradient>
+    <linearGradient id="glow" x2="1" y2="1"><stop stop-color="#8cf5ff"/><stop offset="1" stop-color="#a88bff"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#688dff" stop-opacity=".45"/><stop offset="1" stop-color="#688dff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="640" height="760" rx="38" fill="url(#bg)"/>
+  <circle cx="320" cy="300" r="248" fill="url(#halo)"/>
+  <circle cx="320" cy="270" r="112" fill="#d2a88f"/>
+  <path d="M207 260c8-99 54-147 124-147 76 0 123 61 119 151-27-35-56-53-88-56-34 40-91 59-155 52Z" fill="#171723"/>
+  <path d="M112 760c8-196 75-305 208-305s200 109 208 305Z" fill="url(#glow)"/>
+  <path d="M244 442c17 25 42 39 76 39s59-14 76-39l37 28c-27 53-64 80-113 80s-86-27-113-80Z" fill="#eee7ff"/>
+  <path d="M266 279h3m102 0h3" stroke="#26202c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M291 334c19 15 39 15 58 0" fill="none" stroke="#9e6158" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="90" cy="112" r="4" fill="#a5f3fc"/><circle cx="530" cy="180" r="5" fill="#c4b5fd"/><circle cx="510" cy="620" r="3" fill="#a5f3fc"/>
+</svg>

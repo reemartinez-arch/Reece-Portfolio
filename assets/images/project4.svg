@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="HelpDesk support tracker concept preview">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#10283b"/>
+      <stop offset="1" stop-color="#202044"/>
+    </linearGradient>
+    <linearGradient id="accent" x2="1">
+      <stop stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="560" fill="url(#background)"/>
+  <circle cx="744" cy="90" r="205" fill="#22d3ee" opacity=".1"/>
+  <circle cx="130" cy="505" r="180" fill="#818cf8" opacity=".11"/>
+  <rect x="94" y="58" width="712" height="444" rx="22" fill="#0b1019" stroke="#43536e" stroke-width="2"/>
+  <path d="M116 58h668a22 22 0 0 1 22 22v31H94V80a22 22 0 0 1 22-22Z" fill="#182132"/>
+  <circle cx="124" cy="85" r="6" fill="#fb7185"/>
+  <circle cx="145" cy="85" r="6" fill="#fbbf24"/>
+  <circle cx="166" cy="85" r="6" fill="#4ade80"/>
+  <rect x="115" y="132" width="154" height="339" rx="13" fill="#121a29"/>
+  <text x="137" y="166" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="15" font-weight="700">HELPDESK</text>
+  <rect x="130" y="187" width="124" height="35" rx="8" fill="#183247"/>
+  <circle cx="148" cy="204" r="5" fill="#67e8f9"/>
+  <rect x="162" y="200" width="57" height="7" rx="3" fill="#dbeafe"/>
+  <circle cx="148" cy="251" r="5" fill="#64748b"/>
+  <rect x="162" y="247" width="63" height="7" rx="3" fill="#64748b"/>
+  <circle cx="148" cy="291" r="5" fill="#64748b"/>
+  <rect x="162" y="287" width="48" height="7" rx="3" fill="#64748b"/>
+  <path d="M137 326h110" stroke="#293447"/>
+  <rect x="137" y="347" width="92" height="7" rx="3" fill="#46546b"/>
+  <rect x="137" y="366" width="70" height="7" rx="3" fill="#46546b"/>
+  <text x="294" y="166" fill="#f8fafc" font-family="Arial,sans-serif" font-size="25" font-weight="700">Support tickets</text>
+  <text x="294" y="191" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">A clear view of requests and their progress</text>
+  <rect x="677" y="146" width="102" height="34" rx="9" fill="url(#accent)"/>
+  <path d="M696 163h12m-6-6v12" stroke="#0b1220" stroke-width="2" stroke-linecap="round"/>
+  <text x="715" y="168" fill="#0b1220" font-family="Arial,sans-serif" font-size="11" font-weight="700">NEW TICKET</text>
+  <rect x="294" y="214" width="485" height="42" rx="9" fill="#151f30"/>
+  <text x="316" y="240" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">REQUEST</text>
+  <text x="598" y="240" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">PRIORITY</text>
+  <text x="698" y="240" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" letter-spacing="1">STATUS</text>
+  <g font-family="Arial,sans-serif">
+    <rect x="294" y="268" width="485" height="60" rx="10" fill="#111a28" stroke="#202b3d"/>
+    <circle cx="318" cy="298" r="8" fill="#38bdf8" opacity=".8"/>
+    <text x="338" y="294" fill="#e2e8f0" font-size="13" font-weight="700">Account access</text>
+    <text x="338" y="312" fill="#77859a" font-size="10">User support request</text>
+    <text x="598" y="302" fill="#fcd34d" font-size="11">Normal</text>
+    <rect x="691" y="286" width="70" height="23" rx="11" fill="#183247"/>
+    <text x="705" y="301" fill="#7dd3fc" font-size="10">Open</text>
+
+    <rect x="294" y="339" width="485" height="60" rx="10" fill="#111a28" stroke="#202b3d"/>
+    <circle cx="318" cy="369" r="8" fill="#a78bfa" opacity=".9"/>
+    <text x="338" y="365" fill="#e2e8f0" font-size="13" font-weight="700">Software issue</text>
+    <text x="338" y="383" fill="#77859a" font-size="10">Application troubleshooting</text>
+    <text x="598" y="373" fill="#fb923c" font-size="11">High</text>
+    <rect x="691" y="357" width="70" height="23" rx="11" fill="#282241"/>
+    <text x="697" y="372" fill="#c4b5fd" font-size="9">In progress</text>
+
+    <rect x="294" y="410" width="485" height="48" rx="10" fill="#111a28" stroke="#202b3d"/>
+    <circle cx="318" cy="434" r="8" fill="#4ade80" opacity=".9"/>
+    <text x="338" y="438" fill="#cbd5e1" font-size="12" font-weight="700">Equipment request</text>
+    <rect x="691" y="422" width="70" height="23" rx="11" fill="#173329"/>
+    <text x="699" y="437" fill="#86efac" font-size="10">Resolved</text>
+  </g>
+</svg>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reece Martinez - Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <div class="logo">Reece Martinez</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.php">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section>
+            <h1>Contact Me</h1>
+            <p>
+                Hi! If you have any questions, suggestions, or just want to say hello, please feel free to fill out the form below.
+                I'll get back to you as soon as I can. You can also email me directly at
+                <a href="mailto:reece.martinez@student.edu.ph">reece.martinez@student.edu.ph</a>.
+            </p>
+        </section>
+
+        <section>
+            <h2>Send Me a Message</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="youremail@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Demo password field <em>(use fake text only; this exercise does not store it)</em></label>
+                    <input type="password" id="password" name="password" placeholder="Never enter a real password" autocomplete="new-password">
+                </div>
+
+                <div class="form-group">
+                    <label>What is your current status?</label>
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="status" value="student" checked>
+                            Student
+                        </label>
+                        <label>
+                            <input type="radio" name="status" value="teacher">
+                            Teacher / Professor
+                        </label>
+                        <label>
+                            <input type="radio" name="status" value="professional">
+                            Working Professional
+                        </label>
+                        <label>
+                            <input type="radio" name="status" value="other">
+                            Other
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>How did you find my website? <em>(Check all that apply)</em></label>
+                    <div class="checkbox-group">
+                        <label>
+                            <input type="checkbox" name="source[]" value="school">
+                            School activity
+                        </label>
+                        <label>
+                            <input type="checkbox" name="source[]" value="friend">
+                            Friend / Classmate
+                        </label>
+                        <label>
+                            <input type="checkbox" name="source[]" value="social">
+                            Social media
+                        </label>
+                        <label>
+                            <input type="checkbox" name="source[]" value="search">
+                            Search engine
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">What is your message about?</label>
+                    <select id="topic" name="topic" required>
+                        <option value="" disabled selected>-- Please select a topic --</option>
+                        <option value="general">General question / Hello</option>
+                        <option value="school">School / Class related</option>
+                        <option value="project">Project collaboration</option>
+                        <option value="feedback">Feedback on the website</option>
+                        <option value="job">Job / Internship offer</option>
+                        <option value="other">Other concern</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message here. Please be polite and detailed." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn">Submit Message</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Other Ways to Reach Me</h2>
+            <h3>Email</h3>
+            <p>
+                <strong>Email:</strong> <a href="mailto:reece.martinez@student.edu.ph">reece.martinez@student.edu.ph</a><br>
+                This is my preferred contact for anything school-related.
+            </p>
+
+            <h3>Location</h3>
+            <p>
+                I'm currently studying in <em>Nabua Camarines Sur in CSPC, Philippines</em>. Classes are usually held on all days in a week,
+                so I might not be able to reply immediately during class hours.
+            </p>
+
+            <p style="margin-top: 20px;">
+                Want to go back? Check out the <a href="index.html">Home page</a> or learn more about me on the
+                <a href="about.php">About page</a>. You can also read more about web development best practices on the
+                <a href="https://developer.mozilla.org/" target="_blank" rel="noopener">MDN Web Docs</a> —
+                it's an external site I highly recommend.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Reece Martinez — BSIT 3rd Year WebLab Project</p>
+        </div>
+    </footer>
+</body>
+</html>

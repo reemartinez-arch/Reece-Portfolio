@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-label="DataDesk project preview">
+  <defs><linearGradient id="a" x2="1" y2="1"><stop stop-color="#102c27"/><stop offset="1" stop-color="#193447"/></linearGradient><linearGradient id="b"><stop stop-color="#6ee7b7"/><stop offset="1" stop-color="#67e8f9"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#a)"/><circle cx="730" cy="92" r="210" fill="#10b981" opacity=".12"/>
+  <rect x="105" y="68" width="690" height="424" rx="24" fill="#0b1417" stroke="#3b625b" stroke-width="2"/>
+  <rect x="105" y="68" width="690" height="47" rx="22" fill="#142423"/><circle cx="135" cy="91" r="6" fill="#fb7185"/><circle cx="156" cy="91" r="6" fill="#fbbf24"/><circle cx="177" cy="91" r="6" fill="#4ade80"/>
+  <rect x="136" y="143" width="625" height="48" rx="12" fill="#152421"/><text x="158" y="173" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="18" font-weight="700">DataDesk</text><text x="643" y="172" fill="#86efac" font-family="Arial,sans-serif" font-size="12">● SYSTEM ONLINE</text>
+  <rect x="136" y="213" width="188" height="94" rx="14" fill="#14221e"/><rect x="343" y="213" width="188" height="94" rx="14" fill="#14221e"/><rect x="550" y="213" width="211" height="94" rx="14" fill="#14221e"/>
+  <text x="157" y="242" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12">TOTAL RECORDS</text><text x="157" y="283" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="34" font-weight="700">2,481</text>
+  <text x="364" y="242" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12">ACTIVE USERS</text><text x="364" y="283" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="34" font-weight="700">+18%</text>
+  <text x="571" y="242" fill="#9ca3af" font-family="Arial,sans-serif" font-size="12">UPTIME</text><text x="571" y="283" fill="#f0fdf4" font-family="Arial,sans-serif" font-size="34" font-weight="700">99.9%</text>
+  <rect x="136" y="328" width="625" height="136" rx="14" fill="#14221e"/><path d="M163 427l67-30 52 13 67-47 70 15 66-44 66 8 71-34 70 21" fill="none" stroke="url(#b)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M163 427l67-30 52 13 67-47 70 15 66-44 66 8 71-34 70 21v83H163Z" fill="#34d399" opacity=".09"/>
+</svg>

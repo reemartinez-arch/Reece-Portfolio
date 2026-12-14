@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript Pop-up Boxes</title>
+</head>
+<body>
+
+<h2>JavaScript Pop-up Boxes</h2>
+
+<button onclick="showAlert()">Show Alert</button>
+<br><br>
+
+<button onclick="enterName()">Enter Your Name</button>
+<br><br>
+
+<button onclick="confirmAction()">Confirm Action</button>
+
+<p id="result"></p>
+
+<script>
+function showAlert() {
+    alert("Welcome to JavaScript Pop-up Boxes!");
+}
+
+function enterName() {
+    let name = prompt("Please enter your name:");
+
+    if (name !== null && name.trim() !== "") {
+        document.getElementById("result").textContent =
+            "Hello, " + name + "! Welcome!";
+    }
+}
+
+function confirmAction() {
+    let answer = confirm("Do you want to continue?");
+
+    if (answer == true) {
+        document.getElementById("result").textContent =
+            "You clicked OK.";
+    } else {
+        document.getElementById("result").textContent =
+            "You clicked Cancel.";
+    }
+}
+</script>
+
+</body>
+</html>
