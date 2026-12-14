@@ -76,5 +76,6 @@ verification. Before deploying:
 
 The ignored local `.env` is prefilled with the TiDB host, port, database, and
 username provided for this project. Set `DB_PASSWORD` in that file before
-connecting. For XAMPP, set `DB_SSL_CA` to a trusted CA bundle path; Render uses
-the system CA bundle configured by the Blueprint.
+connecting. For XAMPP, set `DB_SSL_CA` to a trusted CA bundle path. On Render,
+the app uses the system CA bundle automatically for TiDB Cloud hosts; the
+Blueprint also sets `DB_SSL_CA` explicitly.
