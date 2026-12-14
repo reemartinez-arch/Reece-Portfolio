@@ -39,9 +39,10 @@ portfolio/
 7. Visit `http://localhost/portfolio/admin/login.php` for the dashboard.
 
 The local seed account is `admin` / `password123`. Change the password before
-deploying. The database connection defaults to the standard local XAMPP values
-(`localhost`, user `root`, no password); update `config/db.php` if your local
-MySQL credentials differ.
+deploying. The ignored `.env` file contains the standard local XAMPP database
+values (`localhost`, user `root`, no password). Update those values if your
+local MySQL credentials differ. Render does not receive this file; configure
+the hosted database values in Render's environment settings.
 
 ## Uploaded files
 
@@ -56,13 +57,16 @@ This repository includes a Render Blueprint in `render.yaml`. It creates a PHP
 The web service uses a paid Starter instance because Render disks are not
 available on the free web-service plan.
 
-Render does not provide a managed MySQL database. Before deploying:
+Render does not provide a managed MySQL database. This app can connect to TiDB
+Cloud Serverless over its MySQL-compatible protocol and uses TLS certificate
+verification. Before deploying:
 
 1. Provision a reachable MySQL database with your preferred database provider.
 2. In Render, choose **New + > Blueprint**, connect this repository, and deploy
-   the Blueprint. Enter the database host, database name, username, and password
-   when prompted for `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD`. Set
-   `DB_PORT` too if the provider does not use `3306`.
+   the Blueprint. Enter the TiDB host, database name, username, and password
+   when prompted for `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD`. The
+   Blueprint sets `DB_PORT` to `4000` and `DB_SSL_CA` to the container's trusted
+   CA bundle.
 3. Initialize the new database with `database/portfolio_db.sql`. The first
    three SQL statements drop and recreate `portfolio_db`; do not run those
    statements against an existing database or one where you need to preserve
@@ -70,6 +74,7 @@ Render does not provide a managed MySQL database. Before deploying:
    console and run the file starting at `SET NAMES utf8mb4;`.
 4. Change the seeded admin password immediately after deployment.
 
-For local XAMPP use, the database connection still defaults to `localhost`,
-`portfolio_db`, and `root` with an empty password. Render supplies the
-connection details through environment variables instead.
+The ignored local `.env` is prefilled with the TiDB host, port, database, and
+username provided for this project. Set `DB_PASSWORD` in that file before
+connecting. For XAMPP, set `DB_SSL_CA` to a trusted CA bundle path; Render uses
+the system CA bundle configured by the Blueprint.
