@@ -48,3 +48,28 @@ MySQL credentials differ.
 Resume PDFs are stored in `uploads/`. Profile and project images are stored in
 `assets/images/`. Back up uploaded files and the database separately when
 moving the project to another machine.
+
+## Deploying on Render
+
+This repository includes a Render Blueprint in `render.yaml`. It creates a PHP
+8.3/Apache web service and a persistent disk for uploaded images and resumes.
+The web service uses a paid Starter instance because Render disks are not
+available on the free web-service plan.
+
+Render does not provide a managed MySQL database. Before deploying:
+
+1. Provision a reachable MySQL database with your preferred database provider.
+2. In Render, choose **New + > Blueprint**, connect this repository, and deploy
+   the Blueprint. Enter the database host, database name, username, and password
+   when prompted for `DB_HOST`, `DB_NAME`, `DB_USER`, and `DB_PASSWORD`. Set
+   `DB_PORT` too if the provider does not use `3306`.
+3. Initialize the new database with `database/portfolio_db.sql`. The first
+   three SQL statements drop and recreate `portfolio_db`; do not run those
+   statements against an existing database or one where you need to preserve
+   data. For a provider-created database, select it in the provider's SQL
+   console and run the file starting at `SET NAMES utf8mb4;`.
+4. Change the seeded admin password immediately after deployment.
+
+For local XAMPP use, the database connection still defaults to `localhost`,
+`portfolio_db`, and `root` with an empty password. Render supplies the
+connection details through environment variables instead.
